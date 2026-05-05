@@ -61,3 +61,11 @@ As requested, this project goes beyond the core requirements:
 - **State Management**: A custom `AuthContext` provides a clean and scalable way to manage both the mocked authentication state and the global visibility of the Login Modal without prop-drilling.
 - **Data Handling**: To adhere to the lightweight nature of the assessment while proving concept validity, data is mocked via `src/data/db.json` and manipulated locally. Every user has 10 uniquely and descriptively named photographs.
 - **Design Philosophy**: We avoided generic UI cards and heavy borders, opting for a minimalist "slate" monochrome palette (`bg-[#fafafa]`). This allows the photography to take center stage, mimicking real-world high-end portfolio websites.
+
+## 🔮 Future Improvements
+With more time, I would:
+1. **Real Backend Integration**: Replace the `db.json` with a real REST or GraphQL API (Node.js/Express with MongoDB) to handle real user accounts and persistent image uploads.
+2. **Cloud Storage**: Integrate Cloudinary or AWS S3 for hosting high-resolution images rather than using external mock URLs.
+3. **Enhanced Animation**: Add framer-motion for smoother page transitions and modal entries.
+4. **Advanced Search**: Implement fuzzy search and multi-tag filtering for images.
+
