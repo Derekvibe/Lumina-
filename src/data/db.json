@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alice Wonderland",
+      "location": "Suffolk",
+      "avatar": "https://i.pravatar.cc/150?u=u1",
+      "bio": "Nature and landscape photographer capturing the serene beauty of the outdoors."
+    },
+    {
+      "id": "u2",
+      "name": "Bob Builder",
+      "location": "Norfolk",
+      "avatar": "https://i.pravatar.cc/150?u=u2",
+      "bio": "Urban and architecture photography focusing on brutalism and city lights."
+    },
+    {
+      "id": "u3",
+      "name": "Charlie Chaplin",
+      "location": "Epping",
+      "avatar": "https://i.pravatar.cc/150?u=u3",
+      "bio": "Portrait and event photographer dedicated to capturing raw human emotion."
+    },
+    {
+      "id": "u4",
+      "name": "Diana Prince",
+      "location": "Suffolk",
+      "avatar": "https://i.pravatar.cc/150?u=u4",
+      "bio": "Wildlife and macro photographer exploring the hidden details of the natural world."
+    }
+  ],
+  "photos": [
+    { "id": "p1", "userId": "u1", "url": "https://picsum.photos/seed/u1p1/800/600", "title": "Morning Dew" },
+    { "id": "p2", "userId": "u1", "url": "https://picsum.photos/seed/u1p2/800/600", "title": "Forest Trail" },
+    { "id": "p3", "userId": "u1", "url": "https://picsum.photos/seed/u1p3/800/600", "title": "Suffolk Coast" },
+    { "id": "p4", "userId": "u1", "url": "https://picsum.photos/seed/u1p4/800/600", "title": "Autumn Leaves" },
+    { "id": "p5", "userId": "u1", "url": "https://picsum.photos/seed/u1p5/800/600", "title": "River Stream" },
+    { "id": "p6", "userId": "u1", "url": "https://picsum.photos/seed/u1p6/800/600", "title": "Misty Mountains" },
+    { "id": "p7", "userId": "u1", "url": "https://picsum.photos/seed/u1p7/800/600", "title": "Wildflowers" },
+    { "id": "p8", "userId": "u1", "url": "https://picsum.photos/seed/u1p8/800/600", "title": "Sunrise Reflection" },
+    { "id": "p9", "userId": "u1", "url": "https://picsum.photos/seed/u1p9/800/600", "title": "Golden Hour" },
+    { "id": "p10", "userId": "u1", "url": "https://picsum.photos/seed/u1p10/800/600", "title": "Pine Cone" },
+
+    { "id": "p11", "userId": "u2", "url": "https://picsum.photos/seed/u2p1/800/600", "title": "City Skyline" },
+    { "id": "p12", "userId": "u2", "url": "https://picsum.photos/seed/u2p2/800/600", "title": "Neon Lights" },
+    { "id": "p13", "userId": "u2", "url": "https://picsum.photos/seed/u2p3/800/600", "title": "Street Corner" },
+    { "id": "p14", "userId": "u2", "url": "https://picsum.photos/seed/u2p4/800/600", "title": "Subway Station" },
+    { "id": "p15", "userId": "u2", "url": "https://picsum.photos/seed/u2p5/800/600", "title": "Urban Texture" },
+    { "id": "p16", "userId": "u2", "url": "https://picsum.photos/seed/u2p6/800/600", "title": "Concrete Jungle" },
+    { "id": "p17", "userId": "u2", "url": "https://picsum.photos/seed/u2p7/800/600", "title": "Night Traffic" },
+    { "id": "p18", "userId": "u2", "url": "https://picsum.photos/seed/u2p8/800/600", "title": "Alleyway" },
+    { "id": "p19", "userId": "u2", "url": "https://picsum.photos/seed/u2p9/800/600", "title": "Bridge Architecture" },
+    { "id": "p20", "userId": "u2", "url": "https://picsum.photos/seed/u2p10/800/600", "title": "Skyscraper" },
+
+    { "id": "p21", "userId": "u3", "url": "https://picsum.photos/seed/u3p1/800/600", "title": "Wedding Smile" },
+    { "id": "p22", "userId": "u3", "url": "https://picsum.photos/seed/u3p2/800/600", "title": "Concert Crowd" },
+    { "id": "p23", "userId": "u3", "url": "https://picsum.photos/seed/u3p3/800/600", "title": "Festival Lights" },
+    { "id": "p24", "userId": "u3", "url": "https://picsum.photos/seed/u3p4/800/600", "title": "Joyful Tears" },
+    { "id": "p25", "userId": "u3", "url": "https://picsum.photos/seed/u3p5/800/600", "title": "Candid Laughter" },
+    { "id": "p26", "userId": "u3", "url": "https://picsum.photos/seed/u3p6/800/600", "title": "Gala Night" },
+    { "id": "p27", "userId": "u3", "url": "https://picsum.photos/seed/u3p7/800/600", "title": "Graduation" },
+    { "id": "p28", "userId": "u3", "url": "https://picsum.photos/seed/u3p8/800/600", "title": "Street Portrait" },
+    { "id": "p29", "userId": "u3", "url": "https://picsum.photos/seed/u3p9/800/600", "title": "Dance Floor" },
+    { "id": "p30", "userId": "u3", "url": "https://picsum.photos/seed/u3p10/800/600", "title": "Stage Performance" },
+
+    { "id": "p31", "userId": "u4", "url": "https://picsum.photos/seed/u4p1/800/600", "title": "Red Fox" },
+    { "id": "p32", "userId": "u4", "url": "https://picsum.photos/seed/u4p2/800/600", "title": "Eagle in Flight" },
+    { "id": "p33", "userId": "u4", "url": "https://picsum.photos/seed/u4p3/800/600", "title": "Deer in Woods" },
+    { "id": "p34", "userId": "u4", "url": "https://picsum.photos/seed/u4p4/800/600", "title": "Spider Web" },
+    { "id": "p35", "userId": "u4", "url": "https://picsum.photos/seed/u4p5/800/600", "title": "Macro Bee" },
+    { "id": "p36", "userId": "u4", "url": "https://picsum.photos/seed/u4p6/800/600", "title": "Butterfly Wings" },
+    { "id": "p37", "userId": "u4", "url": "https://picsum.photos/seed/u4p7/800/600", "title": "Owl at Night" },
+    { "id": "p38", "userId": "u4", "url": "https://picsum.photos/seed/u4p8/800/600", "title": "Hummingbird" },
+    { "id": "p39", "userId": "u4", "url": "https://picsum.photos/seed/u4p9/800/600", "title": "Frog on Leaf" },
+    { "id": "p40", "userId": "u4", "url": "https://picsum.photos/seed/u4p10/800/600", "title": "Wolf Pack" }
+  ]
+}
